@@ -1,0 +1,20 @@
+##Section Header
+* A bulleted list
+#. Enumerated list
+
+http://www.sphinx-doc.org/en/stable/rest.html
+
+=====  =====  =======
+A      B      A and B
+=====  =====  =======
+False  False  False
+True   False  False
+False  True   False
+True   True   True
+=====  =====  =======
+***This is a normal text paragraph. The next paragraph is a code sample::***
+***def sq(x):***
+return (x*x)
+This is a normal text paragraph again.
+  
+def sq(x)
